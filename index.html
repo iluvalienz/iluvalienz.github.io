@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jayla Greene</title>
+<meta name="claude:search" content="An interactive resume website for Jayla Greene that looks like a 1990s computer desktop. Visitors open folders for education, experience, projects and skills, drag windows around, use a Start menu and switch the pixel art wallpaper. Also: portfolio, personal site, online CV, retro OS.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Pixelify+Sans:wght@400..700&family=VT323&display=swap">
+<style>
+:root{color-scheme:light;--g:#c9c9c9;--lo:#7d7d7d;--ink:#111;--bar:#1c1cab;--sel:#1c1cab;--wall:#7fb4ff}
+.sunset{--bar:#6425ad;--sel:#c2307c;--wall:#e87bb0}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:21px/1.2 VT323,"Courier New",monospace;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}p,ul,h1,h2,h3{margin:0}h1,h2,h3,.px{font-family:"Pixelify Sans",VT323,monospace;font-weight:500;line-height:1.05}
+.up{background:var(--g);border:2px solid;border-color:#fff #333 #333 #fff;box-shadow:inset -2px -2px 0 var(--lo)}
+.up:is(button,a):active,.up[aria-pressed=true],.up[aria-expanded=true]{border-color:#333 #fff #fff #333;box-shadow:inset 2px 2px 0 var(--lo)}
+:focus-visible{outline:2px dotted var(--ink);outline-offset:-6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#os{position:relative;height:100%;overflow:hidden}#wp{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+#icons{position:absolute;left:8px;top:12px;bottom:56px;display:flex;flex-flow:column wrap;align-content:flex-start;gap:4px}
+.ic{width:96px;background:none;border:0;padding:4px 2px;text-align:center;font:500 15px/1.1 "Pixelify Sans",VT323,monospace}
+.ic svg{width:52px;height:44px;display:block;margin:0 auto 3px;shape-rendering:crispEdges}
+.ic span{display:inline-block;background:rgba(255,255,255,.86);padding:2px 5px}.ic:hover span,.ic:focus-visible span{background:var(--sel);color:#fff}.ic:focus-visible{outline:none}
+#trash{position:absolute;right:14px;bottom:62px}
+</style>
+<div id="os"><canvas id="wp" aria-hidden="true"></canvas><nav id="icons" aria-label="Desktop"></nav>
+
+<style>
+.win{position:absolute;display:flex;flex-direction:column;width:600px;max-width:calc(100% - 126px);max-height:calc(100% - 66px);padding:3px;box-shadow:inset -2px -2px 0 var(--lo),5px 6px 0 rgba(0,0,0,.4)}
+.win[hidden]{display:none}.win:focus{outline:none}
+.tb{display:flex;align-items:center;gap:3px;background:#8d8d8d;color:#fff;padding:3px 3px 3px 10px;touch-action:none;user-select:none;cursor:move;flex:none}
+.on .tb{background:var(--bar)}.tb h2{flex:1;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb button{width:36px;height:34px;padding:0;color:#111;flex:none}.tb svg{display:block;margin:auto;shape-rendering:crispEdges}
+.bd{overflow:auto;padding:22px;flex:1}.pg{background:#fff;border:2px solid;border-color:#555 #fff #fff #555;margin-top:3px}
+.st{flex:none;border:2px solid;border-color:var(--lo) #fff #fff var(--lo);margin-top:3px;padding:2px 8px;font-size:18px}
+.max{left:6px!important;top:6px!important;width:calc(100% - 12px)!important;height:calc(100% - 60px);max-width:none;max-height:none}
+.b{min-height:46px;padding:6px 20px;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;font:500 18px "Pixelify Sans",VT323,monospace;outline:2px solid #111}
+.row{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px}
+.bd ul{list-style:none;padding:0}.bd li{padding-left:22px;position:relative;margin-top:9px}.bd li::before{content:"";position:absolute;left:3px;top:8px;width:8px;height:8px;background:var(--bar)}
+.bd h3{font-size:25px}.w{color:#444;margin-top:3px}
+#welcome{width:640px}#welcome .bd{text-align:center;padding:clamp(24px,5vw,48px) 20px 30px}#welcome h1{font-size:clamp(42px,8vw,72px)}#welcome p{max-width:30em;margin:16px auto 0;font-size:23px}#welcome .row{justify-content:center}
+.i{opacity:0}
+.msg{display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;align-items:center}.msg>svg{width:100%;height:auto;overflow:visible}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;padding:10px 10px 0}.tabs button{border-bottom:0;min-height:44px;padding:6px 14px;font:500 17px "Pixelify Sans",VT323,monospace;box-shadow:none;margin-top:4px}.tabs [aria-selected=true]{background:#fff;margin-top:0;padding-bottom:10px}
+dl{margin:0}dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 16px;padding:10px 0;border-bottom:2px dotted #aaa}dl div:last-child{border:0}dt{font:500 18px/1.2 "Pixelify Sans",VT323,monospace}dd{margin:0}
+.fld{display:grid;grid-template-columns:90px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:8px}.fld b{font-weight:400}.fld span{background:#fff;border:2px solid;border-color:#555 #fff #fff #555;padding:8px;overflow-wrap:anywhere}
+#resume .bd{font:16px/1.38 Cambria,Caladea,Georgia,serif;color:#000;padding:34px clamp(16px,6%,48px) 44px}#resume :is(.bd h2,.bd h3){font-family:inherit;font-weight:700}
+#resume header{text-align:center;border-bottom:1px solid #000;padding-bottom:12px}#resume header h2{font-size:37px;line-height:1.1;margin-bottom:4px}#resume header p{font-size:15.5px;margin-top:3px}
+#resume em{color:#4d4d4d;font-size:.95em}#resume h3{font-size:17.6px;line-height:1.2;border-bottom:2px solid #000;margin:22px 0 10px;padding-bottom:4px}#resume .ro{margin-top:10px}#resume .sl{margin-top:5px}
+#resume ul{margin-left:20px}#resume li{margin-top:3px;padding-left:20px}#resume li::before{content:"❖";background:none;width:auto;height:auto;left:0;top:.25em;font-size:11px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pics button{padding:10px}.pics i{display:block;height:100px;margin-bottom:8px;border:2px solid #333}
+@media(max-width:640px){#icons{right:4px;left:4px;bottom:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ic{width:auto}#trash{display:none}.win{left:8px!important;width:calc(100% - 16px)!important;max-width:none}.bd{padding:16px}.msg{grid-template-columns:minmax(0,1fr)}.msg>svg{max-width:110px}dl div{grid-template-columns:minmax(0,1fr)}.tb button{width:40px;height:40px}.tabs button{padding:6px 9px;font-size:15px}#tl button{padding:0 7px}#ck{padding:0 6px}}
+</style>
+<main id="wins">
+<section class="win up" id="welcome" data-t="welcome.exe" data-p="50,8"><div class="bd pg"><h1 id="type">Jayla Greene</h1><p>Digital forensics student at UAB, pre-law track. I also build websites and apps.</p><div class="row"><button class="b up" data-o="experience">Start here</button><button class="b up" data-o="resume">Full resume</button></div></div><div class="st">Tip: open any folder. You can drag the windows, too.</div></section>
+
+<section class="win up" id="about" data-t="About me" data-p="30,16"><div class="bd"><div class="msg"><svg viewBox="0 0 110 110" aria-hidden="true" shape-rendering="crispEdges"><path fill="#555" d="M34 16h50v6h10v10h6v36h-6v10H84v6H62v16h-8V90h-8v-6H34v-6H24V68h-6V32h6V22h10z"/><path fill="#fff" stroke="#111" stroke-width="4" d="M28 10h50v6h10v10h6v36h-6v10H78v6H56v16h-6V84h-8v-6H28v-6H18V62h-6V26h6V16h10z"/><path fill="var(--bar)" d="M46 20h14v12H46zM42 38h18v24h6v8H40v-8h6V46h-4z"/></svg><div><h3>Hi, I'm Jayla.</h3><p style="margin-top:10px">I'm a digital forensics student at the University of Alabama at Birmingham. I've interned in cybersecurity, built websites for real clients and handled IT projects.</p><p style="margin-top:10px">I know my way around Python, Linux and security tools, and I care about using technology to protect people and pursue justice.</p></div></div><div class="row"><button class="b up" data-o="goal">My goal</button><button class="b up" data-x>OK</button></div></div></section>
+
+<section class="win up" id="education" data-t="Education" data-p="55,24"><div class="bd pg"><h3>University of Alabama at Birmingham (UAB)</h3><p>B.S. Digital Forensics, pre-law track</p><p class="w">Spring 2030</p><h3 style="margin-top:28px">Alabama School of Cyber Technology and Engineering (ASCTE)</h3><p class="w">April 2026</p></div><div class="st">2 schools</div></section>
+
+<section class="win up" id="experience" data-t="Experience" data-p="45,12" style="width:680px"><div class="tabs" role="tablist" aria-label="Jobs"></div><div class="bd pg" id="job" role="tabpanel" style="margin-top:0;min-height:min(390px,45vh)"></div><div class="st">4 jobs. Click a tab to switch.</div></section>
+
+<section class="win up" id="invisiprayer" data-t="Invisiprayer" data-p="100,26" style="width:440px"><div class="bd pg"><svg viewBox="0 0 240 200" fill="none" aria-hidden="true" style="width:150px;display:block;margin:0 auto 12px"><rect x="82" y="20" width="96" height="172" rx="16" fill="#8a8a8a"/><rect x="70" y="8" width="96" height="172" rx="16" fill="#22063f"/><rect x="77" y="16" width="82" height="156" rx="9" fill="#e64596"/><rect x="103" y="20" width="30" height="7" rx="4" fill="#22063f"/><path fill="#fff3f8" d="M90 38h48q6 0 6 6v18q0 6-6 6H98l-10 9V44q0-6 2-6z"/><path stroke="#e64596" stroke-width="4" d="M96 48h38M96 57h26"/><path fill="#ff8a1f" d="M98 84h48q6 0 6 6v26l-10-7H98q-6 0-6-6V90q0-6 6-6z"/><path stroke="#22063f" stroke-width="4" d="M100 93h40M100 101h28"/><rect x="101" y="136" width="34" height="26" rx="4" fill="#fff3f8"/><path fill="none" stroke="#fff3f8" stroke-width="5" d="M108 137v-7a10 10 0 0120 0v7"/><circle cx="118" cy="147" r="4" fill="#22063f"/><path stroke="#22063f" stroke-width="3" d="M118 148v8"/></svg><h3>Invisiprayer</h3><p class="w">2025 to now</p><ul><li>Designed and launched a Flask web platform where teens can get anonymous prayer and mental health support</li><li>Built the login, access controls and database with a focus on privacy</li><li>Hosted it in the cloud on AWS Elastic Beanstalk</li></ul></div></section>
+
+<section class="win up" id="chair" data-t="Toddler Mobility Trainer" data-p="5,10" style="width:440px"><div class="bd pg"><svg viewBox="0 0 240 200" fill="none" aria-hidden="true" style="width:150px;display:block;margin:0 auto 12px"><ellipse cx="128" cy="180" rx="92" ry="12" fill="#8a8a8a"/><path fill="#ff9fce" d="M62 26q14-10 26 2l14 74h64q12 0 12 12v14H88q-12 0-14-12z"/><path fill="#f3c6de" d="M62 26q8-7 16-4l16 88h84v6H88z" opacity=".55"/><path fill="#ff8a1f" d="M100 88h68q8 0 8 8v8h-73z"/><path fill="none" stroke="#22063f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M66 34L44 28M172 126l14 34h24M112 72h44v26"/><rect x="146" y="40" width="48" height="34" rx="5" fill="#22063f" transform="rotate(12 170 57)"/><rect x="151" y="45" width="38" height="24" fill="#f3c6de" transform="rotate(12 170 57)"/><circle cx="162" cy="54" r="4" fill="#e64596"/><circle cx="176" cy="58" r="4" fill="#ff8a1f"/><circle cx="104" cy="136" r="44" fill="none" stroke="#22063f" stroke-width="10"/><circle cx="104" cy="136" r="35" fill="none" stroke="#f3c6de" stroke-width="4"/><path stroke="#f3c6de" stroke-width="4" d="M104 101v70M69 136h70M79 111l50 50M129 111l-50 50"/><circle cx="104" cy="136" r="9" fill="#ff8a1f"/><circle cx="182" cy="166" r="14" fill="#22063f"/><circle cx="182" cy="166" r="5" fill="#f3c6de"/></svg><h3>Toddler Mobility Trainer</h3><p class="w">Make Good, summer 2026</p><ul><li>3D printed parts for a custom adaptive wheelchair on Prusa XL and Prusa HT90 printers</li><li>Coordinated the delivery, press coverage and communication with the family</li><li>Drafted press materials and helped coordinate a news segment</li></ul></div></section>
+
+<section class="win up" id="skills" data-t="Skills" data-p="65,14" style="width:660px"><div class="bd pg"><dl id="sk"></dl></div><div class="st">7 items</div></section>
+
+<section class="win up" id="goal" data-t="My goal" data-p="60,30" style="width:540px"><div class="bd"><div class="msg"><svg viewBox="0 0 240 200" fill="none" aria-hidden="true"><ellipse cx="78" cy="176" rx="58" ry="14" fill="#8a8a8a"/><ellipse cx="70" cy="164" rx="54" ry="15" fill="#22063f"/><ellipse cx="70" cy="156" rx="54" ry="15" fill="#e64596"/><ellipse cx="70" cy="155" rx="40" ry="9" fill="#ff9fce"/><path stroke="#8a8a8a" stroke-width="15" stroke-linecap="round" d="M124 92l96 78"/><path stroke="#fff3f8" stroke-width="15" stroke-linecap="round" d="M112 78l98 78"/><g transform="rotate(-51 100 72)"><rect x="50" y="42" width="100" height="58" fill="#ff9fce"/><rect x="50" y="78" width="100" height="22" fill="#e64596"/><rect x="38" y="36" width="20" height="70" rx="5" fill="#fff3f8"/><rect x="142" y="36" width="20" height="70" rx="5" fill="#fff3f8"/><rect x="94" y="42" width="12" height="58" fill="#ff8a1f"/></g></svg><div><h3>Cybercrime law</h3><p style="margin-top:10px">After I finish my degree at UAB, I want to go to law school. My long-term goal is to specialize in cybercrime law, using technology to protect people and pursue justice.</p></div></div><div class="row"><button class="b up" data-o="contact">Contact me</button><button class="b up" data-x>OK</button></div></div></section>
+
+<section class="win up" id="contact" data-t="New message" data-p="50,20" style="width:560px"><div class="bd"><div class="fld"><b>To:</b><span>jaylaegreene@gmail.com</span></div><div class="fld"><b>LinkedIn:</b><span>Jayla Greene</span></div><div class="row"><a class="b up" href="mailto:jaylaegreene@gmail.com">Write an email</a><button class="b up" id="copy">Copy my email</button></div></div></section>
+
+<section class="win up" id="resume" data-t="resume.txt" data-p="50,4" style="width:760px"><div class="bd pg"><header><h2>JAYLA GREENE</h2><p><em>Cybersecurity &amp; Digital Forensics ◆ UAB Digital Forensics Student ◆ Pre-Law Track</em></p><p>jaylaegreene@gmail.com ◆ LinkedIn: Jayla Greene</p></header>
+<h3>SUMMARY</h3>
+<p>Dedicated and driven digital forensics student at the University of Alabama at Birmingham. Brings hands-on security experience through a SAIC internship, real-world web development and IT project experience, strong technical skills in Python, Linux, and security tools, and a proven ability to communicate and collaborate in professional environments. Passionate about using technology to protect people and pursue justice, with a long-term goal of specializing in cybercrime law.</p>
+<h3>EDUCATION</h3>
+<p class="ro"><b>University of Alabama at Birmingham (UAB)</b> <em>Spring 2030</em></p>
+<p>B.S. Digital Forensics, Pre-Law Track</p>
+<p class="ro"><b>Alabama School of Cyber Technology and Engineering (ASCTE)</b> <em>April 2026</em></p>
+<h3>TECHNICAL SKILLS</h3>
+<p class="sl"><b>Languages &amp; Scripting:</b> Python, Bash scripting, JavaScript (Flask/web development)</p>
+<p class="sl"><b>Security Tools:</b> Axonius, Anomali, VMware, Linux Terminal, SIEM concepts, log analysis</p>
+<p class="sl"><b>Platforms &amp; Systems:</b> Mac OSX, Linux, Windows, Microsoft Office Suite (Word, Excel, PowerPoint, Outlook)</p>
+<p class="sl"><b>Cloud &amp; Development:</b> AWS Elastic Beanstalk, Flask, database management, user authentication</p>
+<p class="sl"><b>Web Development:</b> Squarespace, WordPress/Elementor, custom HTML/CSS</p>
+<p class="sl"><b>Other Tools:</b> Adobe Creative Suite, Zapier, HoneyBook</p>
+<p class="sl"><b>Soft Skills:</b> Compliance reporting, security documentation, cross-functional collaboration, written and verbal communication, attention to detail</p>
+<h3>EXPERIENCE</h3>
+<p class="ro"><b>Web Developer &amp; Contractor</b> ◆ <i>PROJECTXYZ</i> <em>Summer 2026</em></p>
+<ul>
+<li>Audited company website, identifying content, structural, and security issues, and presented findings to leadership</li>
+<li>Built and maintained client-facing websites using Squarespace and custom code for a defense and federal contracting firm</li>
+<li>Design and build client websites for organizations including SoloTech Solutions (an SDVOSB defense consulting firm) and FAITH Initiative, using Squarespace, WordPress/Elementor, and custom HTML/CSS</li>
+<li>Manage full site builds including image embedding, custom HTML/CSS, collapsible sections, and multi-page navigation</li>
+</ul>
+<p class="ro"><b>Cybersecurity Intern</b> ◆ <i>SAIC</i> <em>2025</em></p>
+<ul>
+<li>Contributed to enterprise-level compliance reporting and security documentation within a defense contractor environment</li>
+<li>Gained hands-on experience with cybersecurity tools including Axonius and Anomali, supporting threat detection and asset management</li>
+<li>Collaborated cross-functionally with security professionals, demonstrating strong communication and adaptability in a corporate setting</li>
+<li>Participated in Ethics Champion program, reinforcing standards of security governance and professional integrity</li>
+<li>Conducted research and reporting for real-world security projects, developing investigative and analytical skills</li>
+</ul>
+<p class="ro"><b>Data &amp; Systems Intern</b> ◆ <i>LunarLab</i> <em>Summer 2025</em></p>
+<ul>
+<li>Designed and developed a data tracking dashboard to optimize visibility across key operational metrics</li>
+<li>Applied Python scripting to automate reporting workflows and improve system efficiency</li>
+<li>Collaborated with engineering team to deliver a functional tool on deadline</li>
+</ul>
+<p class="ro"><b>Chief of Marketing</b> ◆ <i>PictureThis</i> <em>2023</em></p>
+<ul>
+<li>Streamlined internal business operations and documentation processes to improve organizational efficiency</li>
+<li>Led communications and content strategy, developing strong written communication and project management skills</li>
+</ul>
+<h3>PROJECTS</h3>
+<p class="ro"><b>Toddler Mobility Trainer (TMT) Project</b> ◆ <i>Make Good</i> <em>Summer 2026</em></p>
+<ul>
+<li>Coordinated delivery logistics, press coverage, and family communication for a custom 3D-printed adaptive wheelchair built for a toddler with mobility needs</li>
+<li>3D-printed chair components using Prusa XL and Prusa HT90 printers</li>
+<li>Drafted press materials and helped coordinate a news segment covering the delivery</li>
+</ul>
+<p class="ro"><b>Invisiprayer</b> <em>2025 – Present</em></p>
+<ul>
+<li>Designed and deployed a Flask-based web platform providing anonymous mental health and prayer support for teens, with access-control features and cloud hosting on AWS Elastic Beanstalk</li>
+<li>Implemented user authentication, database management, and privacy-focused design, demonstrating applied knowledge of secure application development</li>
+</ul></div></section>
+
+<section class="win up" id="wallpaper" data-t="Wallpaper" data-p="70,26" style="width:460px"><div class="bd"><div class="pics"><button class="up" data-w="day" aria-pressed="true"><i style="background:linear-gradient(#7fb4ff 58%,#7ccb4c 58%)"></i>Sunny day</button><button class="up" data-w="sunset" aria-pressed="false"><i style="background:linear-gradient(#6b2fb3,#f06aa8 38%,#ff9a3c 58%,#4a1c6e 58%)"></i>Sunset</button></div></div></section>
+
+<section class="win up" id="bin" data-t="Trash" data-p="80,40" style="width:400px"><div class="bd"><p>The trash is empty. All the good stuff is in the folders.</p><div class="row"><button class="b up" data-x>OK</button></div></div></section>
+</main>
+
+<style>
+#task{position:absolute;inset:auto 0 0;height:50px;z-index:9500;display:flex;gap:5px;padding:4px;align-items:stretch}
+#task button{font:500 17px "Pixelify Sans",VT323,monospace;padding:0 12px;white-space:nowrap}#sb{display:flex;align-items:center;gap:8px;flex:none}
+#tl{flex:1;display:flex;gap:4px;overflow:hidden}#tl button{flex:0 1 160px;overflow:hidden;text-overflow:ellipsis;text-align:left}
+#ck{border:2px solid;border-color:var(--lo) #fff #fff var(--lo);padding:0 10px;display:flex;align-items:center;flex:none}
+#menu{position:absolute;left:4px;bottom:50px;z-index:9600;width:240px;max-height:calc(100% - 60px);overflow:auto;padding:4px}#menu[hidden]{display:none}
+#menu button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;border:0;background:none;text-align:left;padding:2px 10px;font:500 18px "Pixelify Sans",VT323,monospace}#menu button:hover,#menu button:focus-visible{background:var(--bar);color:#fff}#menu svg{width:32px;height:28px;flex:none;shape-rendering:crispEdges}
+</style>
+<div id="menu" class="up" hidden></div>
+<div id="task" class="up"><button id="sb" class="up" aria-expanded="false" aria-controls="menu"><svg width="22" height="20" viewBox="0 0 11 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="#6425ad" d="M2 0h4v1h1v1h1v4H7v1H6v1H2V7H1V6H0V2h1V1h1z"/><path fill="#ffb3d6" d="M2 1h4v1h1v4H6v1H2V6H1V2h1z"/><path fill="#ff8a1f" d="M7 7h2v1h1v1h1v1H9V9H8V8H7z"/></svg>Start</button><div id="tl"></div><div id="ck"></div></div>
+</div>
+
+<script>{
+const $=i=>document.getElementById(i),os=$('os'),phone=()=>os.clientWidth<=640,all=[...document.querySelectorAll('.win')];
+// ---- icons ----
+const sv=p=>`<svg viewBox="0 0 26 22" aria-hidden="true">${p}</svg>`;
+const folder=m=>sv(`<path fill="#111" d="M2 3h9v2h11v3h3v11H2z"/><path fill="#d9c93f" d="M3 4h7v2h11v12H3z"/><path fill="#fff27a" d="M6 8h18v10H4v-5h2z"/><path fill="#fffbd0" d="M6 8h18v1H6z"/>${m}`);
+const ico={about:folder('<path fill="#111" d="M13 10h2v2h-2zM13 13h2v4h-2z"/>'),education:folder('<path fill="#1c1cab" d="M14 9h2v1h3v1h2v1h-3v1h-6v-1h-3v-1h2v-1h3zM12 14h6v2h-6z"/>'),experience:folder('<path fill="#8a4b1c" d="M10 11h10v6H10zM13 10h4v1h-4z"/><path fill="#fff27a" d="M14 13h2v2h-2z"/>'),projects:folder('<path fill="#e64596" d="M10 11h4v5h-4z"/><path fill="#6425ad" d="M16 11h4v5h-4z"/>'),skills:folder('<path fill="#111" d="M10 11h2v1h1v2h-1v1h-2v-1h1v-2h-1zM14 15h5v1h-5z"/>'),goal:folder('<path fill="#d3262e" d="M14 9h7v4h-7z"/><path fill="#111" d="M13 9h1v8h-1z"/>'),
+resume:sv('<path fill="#111" d="M4 1h17v1h1v19H4z"/><path fill="#2a2ad0" d="M5 2h15v1h1v17H5z"/><path fill="#fff" d="M8 11h10v9H8z"/><path fill="#ccc" d="M9 2h9v6H9z"/><path fill="#111" d="M14 3h2v4h-2zM10 13h6v1h-6zM10 16h6v1h-6z"/>'),
+contact:sv('<path fill="#111" d="M1 4h24v15H1z"/><path fill="#fff" d="M2 5h22v13H2z"/><path fill="#e64596" d="M2 5h2v1h2v1h2v1h2v1h2v1h2V9h2V8h2V7h2V6h2V5h2v2h-2v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1H8V9H6V8H4V7H2z"/>'),
+wallpaper:sv('<path fill="#111" d="M2 1h22v16H2zM9 17h8v2h3v2H6v-2h3z"/><path fill="#ccc" d="M3 2h20v14H3z"/><path fill="#7fb4ff" d="M5 4h16v6H5z"/><path fill="#7ccb4c" d="M5 9h7V8h9v6H5z"/><path fill="#fff27a" d="M7 5h2v2H7z"/>'),
+bin:sv('<path fill="#111" d="M10 0h6v2h5v3H5V2h5zM6 6h14l-1 16H7z"/><path fill="#ddd" d="M6 3h14v1H6zM8 7h2v13H8zM12 7h2v13h-2zM16 7h2v13h-2z"/>')};
+const names={about:'About me',education:'Education',experience:'Experience',projects:'Projects',skills:'Skills',goal:'My goal',resume:'Full resume',contact:'Contact',wallpaper:'Wallpaper',bin:'Trash'};
+const btn=(k,c)=>`<button class="${c}" data-o="${k}"${k==='bin'&&c==='ic'?' id="trash"':''}>${ico[k]}<span>${names[k]}</span></button>`,keys=Object.keys(names);
+$('icons').innerHTML=keys.slice(0,9).map(k=>btn(k,'ic')).join('');$('icons').insertAdjacentHTML('afterend',btn('bin','ic'));$('menu').innerHTML=keys.map(k=>btn(k,'')).join('');
+// ---- resume content ----
+const jobs=[
+['PROJECTXYZ','Web Developer and Contractor','Summer 2026',['Audited the company website for content, structure and security issues, then presented the findings to leadership','Built and maintained client websites for a defense and federal contracting firm','Designed sites for organizations including SoloTech Solutions, an SDVOSB defense consulting firm, and FAITH Initiative','Used Squarespace, WordPress with Elementor, and custom HTML and CSS','Handled full builds: images, collapsible sections and multi-page navigation']],
+['SAIC','Cybersecurity Intern','2025',['Helped with compliance reports and security documentation at a defense contractor','Used Axonius and Anomali to support threat detection and asset management','Worked with security professionals across teams','Took part in the Ethics Champion program','Researched and reported on real security projects']],
+['LunarLab','Data and Systems Intern','Summer 2025',['Designed and built a dashboard that tracks key numbers','Wrote Python scripts to automate reporting','Worked with the engineering team to deliver on deadline']],
+['PictureThis','Chief of Marketing','2023',['Streamlined business operations and documentation','Led communications and content strategy']]];
+const skills=[['Languages','Python, Bash scripting, JavaScript (Flask and web development)'],['Security tools','Axonius, Anomali, VMware, Linux terminal, SIEM concepts, log analysis'],['Systems','Mac OSX, Linux, Windows, Microsoft Office (Word, Excel, PowerPoint, Outlook)'],['Cloud and dev','AWS Elastic Beanstalk, Flask, database management, user authentication'],['Web','Squarespace, WordPress with Elementor, custom HTML and CSS'],['Other tools','Adobe Creative Suite, Zapier, HoneyBook'],['People skills','Compliance reporting, security documentation, cross-functional collaboration, written and verbal communication, attention to detail']];
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,tabs=document.querySelector('.tabs');
+$('sk').innerHTML=skills.map(s=>`<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('');
+tabs.innerHTML=jobs.map((j,i)=>`<button class="up" role="tab" id="tab${i}" aria-controls="job">${j[0]}</button>`).join('');
+const job=i=>{const j=jobs[i];[...tabs.children].forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});$('job').setAttribute('aria-labelledby','tab'+i);$('job').innerHTML=`<h3>${j[1]}</h3><p class="w">${j[0]}, ${j[2][0].toLowerCase()+j[2].slice(1)}</p>${ul(j[3])}`;$('job').scrollTop=0};job(0);
+tabs.onclick=e=>{const i=[...tabs.children].indexOf(e.target);if(i>=0)job(i)};
+tabs.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=([...tabs.children].indexOf(document.activeElement)+d+4)%4;job(n);tabs.children[n].focus()}};
+// ---- windows ----
+let z=10;const X={min:'<path d="M2 9h8v2H2z"/>',max:'<path d="M1 1h10v10H1zM3 4v5h6V4z" fill-rule="evenodd"/>',x:'<path d="M1 1h2v1h1v1h1v1h2V3h1V2h1V1h2v2h-1v1H9v1H8v2h1v1h1v1h1v2H9v-1H8V9H7V8H5v1H4v1H3v1H1V9h1V8h1V7h1V5H3V4H2V3H1z"/>'};
+all.forEach(w=>{w.hidden=true;w.tabIndex=-1;w.setAttribute('role','dialog');w.setAttribute('aria-label',w.dataset.t);
+w.insertAdjacentHTML('afterbegin',`<div class="tb"><h2>${w.dataset.t}</h2>${[['min','Minimize'],['max','Maximize'],['x','Close']].map(([k,l])=>`<button class="up" data-k="${k}" aria-label="${l} ${w.dataset.t}"><svg width="16" height="16" viewBox="0 0 12 12">${X[k]}</svg></button>`).join('')}</div>`);
+const t=w.querySelector('.tb');let d=null;
+t.addEventListener('pointerdown',e=>{if(e.target.closest('button')||w.classList.contains('max')||e.button)return;d=[e.clientX-w.offsetLeft,e.clientY-w.offsetTop];t.setPointerCapture(e.pointerId)});
+t.addEventListener('pointermove',e=>{if(!d)return;w.style.left=Math.max(80-w.offsetWidth,Math.min(os.clientWidth-80,e.clientX-d[0]))+'px';w.style.top=Math.max(0,Math.min(os.clientHeight-100,e.clientY-d[1]))+'px'});
+['pointerup','pointercancel'].forEach(v=>t.addEventListener(v,()=>d=null));
+t.addEventListener('dblclick',e=>{if(!e.target.closest('button'))w.classList.toggle('max')});
+w.addEventListener('pointerdown',()=>front(w))});
+const vis=()=>all.filter(w=>!w.hidden).sort((a,b)=>b.style.zIndex-a.style.zIndex);
+const tasks=()=>{const top=vis()[0];all.forEach(w=>w.classList.toggle('on',w===top));$('tl').innerHTML=all.filter(w=>w.dataset.run).map(w=>`<button class="up" data-task="${w.id}" aria-pressed="${w===top}">${w.dataset.t}</button>`).join('')};
+const front=w=>{if(vis()[0]!==w||!w.classList.contains('on')){w.style.zIndex=++z;tasks()}};
+const show=(id,quiet)=>{const w=$(id),fresh=!w.dataset.run;w.hidden=false;w.dataset.run=1;
+if(fresh){w.classList.remove('max');const [px,py]=w.dataset.p.split(',').map(Number),L=phone()?8:118,W=os.clientWidth-L-12-w.offsetWidth,H=os.clientHeight-62-w.offsetHeight;w.style.left=Math.max(8,L+Math.max(0,W)*px/100)+'px';
+let top=Math.max(6,Math.min(H,os.clientHeight*py/100));if(id==='welcome'&&phone())top=Math.max(6,Math.min(H,$('icons').offsetHeight+22));w.style.top=top+'px'}
+w.style.zIndex=++z;tasks();if(!quiet)w.focus({preventScroll:true})};
+const hide=(w,close)=>{w.hidden=true;if(close)delete w.dataset.run;tasks();vis()[0]?.focus({preventScroll:true})};
+const open=id=>{$('menu').hidden=true;$('sb').setAttribute('aria-expanded',false);if(id==='projects'){show('chair');show('invisiprayer')}else show(id);};
+os.addEventListener('click',e=>{const o=e.target.closest('[data-o]'),k=e.target.closest('[data-k]'),x=e.target.closest('[data-x]'),t=e.target.closest('[data-task]'),p=e.target.closest('[data-w]');
+if(o)open(o.dataset.o);else if(k){const w=k.closest('.win');k.dataset.k==='max'?w.classList.toggle('max'):hide(w,k.dataset.k==='x')}else if(x)hide(x.closest('.win'),1);
+else if(t){const w=$(t.dataset.task);!w.hidden&&w.classList.contains('on')?hide(w):show(w.id)}else if(p)paper(p.dataset.w);
+if(!e.target.closest('#menu,#sb')){$('menu').hidden=true;$('sb').setAttribute('aria-expanded',false)}});
+$('sb').onclick=()=>{const m=$('menu');m.hidden=!m.hidden;$('sb').setAttribute('aria-expanded',!m.hidden);if(!m.hidden)m.firstChild.focus()};
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!$('menu').hidden){$('menu').hidden=true;$('sb').setAttribute('aria-expanded',false);$('sb').focus()}else if(vis()[0])hide(vis()[0],1)});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('jaylaegreene@gmail.com');$('copy').textContent='Copied!'}catch{$('copy').textContent='Select the address above'}};
+const clock=()=>$('ck').textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});clock();setInterval(clock,10000);
+// ---- pixel art wallpaper ----
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),pal={
+day:{sky:['#6aa6ff','#7fb8ff','#9accff','#c4e4ff'],cl:['#ffffff','#dcecff'],far:['#8fd6a0','#79c78c'],mid:['#8ed957','#7bcb48'],near:['#6cc03e','#59ab33'],tree:['#2f8f4e','#237a43','#4db162'],trunk:'#7a4a2a',fl:['#fff27a','#ffffff','#ff9ccb'],rock:['#8c95a8','#6d7689']},
+sunset:{sky:['#5a27a0','#a03bb0','#ee639f','#ffa552'],cl:['#ffb3cf','#f58bb8'],far:['#a5479c','#8f3a92'],mid:['#7c2f91','#6c2784'],near:['#551d78','#47176a'],tree:['#35105a','#290b49','#7a2f8f'],trunk:'#1f0838',fl:['#ff8a1f','#ff8fc4','#ffd0e6'],rock:['#6b4390','#4c2b70']}};
+let theme='day';try{if(localStorage.getItem('jg-wall')==='sunset')theme='sunset'}catch{}
+const draw=()=>{const c=$('wp'),w=c.width=Math.max(90,Math.round(os.clientWidth/4)),h=c.height=Math.max(90,Math.round(os.clientHeight/4)),g=c.getContext('2d'),P=pal[theme],im=g.createImageData(w,h),B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+let s=7;const r=()=>(s=s*16807%2147483647)/2147483647,sky=P.sky.map(hex),set=(x,y,q)=>{const i=(y*w+x)*4;im.data[i]=q[0];im.data[i+1]=q[1];im.data[i+2]=q[2];im.data[i+3]=255};
+const hz=h*.6,f1=x=>hz-h*.07+Math.sin(x/w*7+1)*h*.045,f2=x=>hz+h*.05+Math.sin(x/w*4+4)*h*.05,f3=x=>h*.82+Math.sin(x/w*3.4+.4)*h*.07;
+const F=[P.far,P.mid,P.near].map(a=>a.map(hex));
+for(let y=0;y<h;y++)for(let x=0;x<w;x++){const b=(B[(y%4)*4+x%4]+.5)/16,t=Math.min(2.99,y/hz*3),k=Math.min(3,Math.floor(t)+(t%1>b?1:0));let q=sky[k];[f1,f2,f3].forEach((f,i)=>{const d=y-f(x);if(d>=0)q=F[i][d/(h*.2)>b?1:0]});set(x,y,q)}
+g.putImageData(im,0,0);const box=(x,y,a,b,q)=>{g.fillStyle=q;g.fillRect(Math.round(x),Math.round(y),Math.round(a),Math.round(b))},disc=(x,y,R,q)=>{for(let j=-R;j<=R;j++){const a=Math.round(Math.sqrt(R*R-j*j));box(x-a,y+j,2*a+1,1,q)}};
+if(theme==='sunset'){g.save();g.beginPath();g.rect(0,0,w,f1(w*.72)+3);g.clip();disc(Math.round(w*.72),Math.round(hz-h*.1),Math.round(h*.13),'#ffd58a');g.restore();for(let x=0;x<w;x++)box(x,f1(x),1,4,P.far[0])}
+[[.24,.13,1],[.58,.07,.8],[.86,.2,1.15],[.43,.29,.65]].forEach(([a,b,k])=>{const x=w*a|0,y=h*b|0,u=Math.min(w,h*1.5)*.035*k;[[-2.4,.5,1],[-1,0,1.5],[.9,-.3,1.8],[2.7,.5,1.1]].forEach(([p,q,m],i,A)=>{disc(x+p*u|0,(y+q*u+1)|0,Math.max(1,m*u|0),P.cl[1])});[[-2.4,.5,1],[-1,0,1.5],[.9,-.3,1.8],[2.7,.5,1.1]].forEach(([p,q,m])=>disc(x+p*u|0,(y+q*u-1)|0,Math.max(1,m*u|0),P.cl[0]));box(x-3*u,y+1*u,6.2*u,.55*u,P.cl[1])});
+const tree=(x,y,k)=>{box(x-k*.12,y-k*.4,k*.24,k*.5,P.trunk);[[-.42,-.6,.38],[.4,-.62,.4],[0,-.95,.46],[-.2,-1.3,.3],[.18,-1.35,.28]].forEach(([a,b,m])=>disc(x+a*k|0,y+b*k|0,m*k|0,P.tree[1]));[[-.46,-.7,.3],[.34,-.7,.32],[-.04,-1.05,.38],[-.2,-1.36,.24]].forEach(([a,b,m])=>disc(x+a*k|0,y+b*k|0,m*k|0,P.tree[0]));for(let i=0;i<k*1.6;i++)box(x+(r()-.65)*k*.9,y-k*(.55+r()*.9),2,1,P.tree[2])};
+tree(w*.04|0,f2(w*.04)+h*.05,h*.24);tree(w*.13|0,f2(w*.13)+h*.08,h*.17);tree(w*.96|0,f2(w*.96)+h*.05,h*.25);tree(w*.87|0,f2(w*.87)+h*.03,h*.14);
+const rx=w*.3|0,ry=f3(rx)+h*.03|0;disc(rx,ry,h*.028|0,P.rock[1]);disc(rx-1,ry-1,h*.022|0,P.rock[0]);
+for(let i=0;i<w*.5;i++){const x=r()*w|0,y=f2(x)+4+r()*(h-f2(x)-4)|0;if(i%3)box(x,y,1,2,y>f3(x)?P.near[1]:P.mid[1]);else{box(x,y,2,2,P.fl[i%P.fl.length]);}}};
+const paper=t=>{theme=t;document.body.classList.toggle('sunset',t==='sunset');document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===t));try{localStorage.setItem('jg-wall',t)}catch{}draw()};paper(theme);
+let lw=os.clientWidth;const osRO=new ResizeObserver(()=>{draw();if(os.clientWidth!==lw){lw=os.clientWidth;all.forEach(w=>{if(!w.hidden)w.style.left=Math.max(8,Math.min(w.offsetLeft,os.clientWidth-w.offsetWidth-8))+'px'})}});osRO.observe(os);
+// ---- boot ----
+show('welcome',1);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const h=$('type'),t=h.textContent;h.setAttribute('aria-label',t);h.innerHTML=[...t].map(c=>`<span class="i" aria-hidden="true">${c}</span>`).join('');const L=[...h.children];let n=0;const ty=setInterval(()=>{if(n<L.length)L[n++].classList.remove('i');else clearInterval(ty)},75)}
+}</script></body></html>
